@@ -1,0 +1,6 @@
+[2024-01-15 08:23:01] INFO: User bob@company.com logged in from 192.168.1.105
+[2024-01-15 08:24:15] INFO: Support ticket created by jane.doe@gmail.com
+[2024-01-15 08:25:30] ERROR: Failed login attempt from 10.0.0.22
+[2024-01-15 08:26:11] INFO: Customer called 555-019-8877 regarding billing
+[2024-01-15 08:27:45] INFO: Admin sarah@corp.com accessed the dashboard
+[2024-01-15 08:29:10] INFO: User mike@company.com logged out successfully
